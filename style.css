@@ -86,3 +86,7 @@ footer{background:#0c0908}.fb{width:15rem;margin-bottom:.8rem}footer>div p{max-w
 @media(max-width:800px){.plots{grid-template-columns:1fr}}
 @media(max-width:560px){.gal.bench:has(figure:nth-child(n)){grid-template-columns:1fr}}
 .tw tbody th{white-space:normal;max-width:12rem;min-width:10rem}
+/* Promo film */
+.film video{display:block;width:100%;height:auto;margin-top:2rem;background:#0c0908;aspect-ratio:16/9}.film .fine{margin-top:1rem}.film.alt{padding-top:0}
+video::cue{font-family:var(--text);font-size:1.05em;background:#0c0908cc}
+.film.alt{padding-top:var(--gap)}.film.alt video{margin-top:0}
